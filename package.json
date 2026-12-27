@@ -1,0 +1,14 @@
+{
+  "name": "meridian-predictions-w1",
+  "version": "1.0.0",
+  "license": "MIT",
+  "private": true,
+  "type": "module",
+  "description": "Meridian Forecast — risk-controlled prediction market bot for predicted-predictions-week-01",
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "backtest": "node src/backtest.mjs",
+    "bot": "node src/bot.mjs",
+    "dry-run": "DRY_RUN=1 ONCE=1 node src/bot.mjs"
+  }
+}
